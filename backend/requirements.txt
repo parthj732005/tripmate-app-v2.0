@@ -1,0 +1,26 @@
+# TripMate Backend Requirements
+# Updated for latest LangChain (v1.0+)
+
+# Flask and Web Framework
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# LangChain and AI
+langchain>=1.0.0
+langchain-openai>=0.2.0
+langchain-core>=1.0.0
+langgraph>=0.2.0
+langgraph-checkpoint>=2.0.0
+
+# API Clients
+amadeus>=8.0.0
+requests>=2.31.0
+
+# JSON Processing
+python-dotenv>=1.0.0
+
+# Database
+# sqlite3 is built-in with Python, no need to install
+
+# Logging (built-in, but listed for clarity)
+# logging - standard library
